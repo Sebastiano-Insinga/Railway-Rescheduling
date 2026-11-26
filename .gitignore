@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+/runs/
+/output/
+/IntegratedRescheduling/
+java/build/
+logs/
+/debug_forced_locos/
+java/cap180/crew_deadhead_length/
+java/nocap/crew_deadhead_length/
